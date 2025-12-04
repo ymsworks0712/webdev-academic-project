@@ -1,0 +1,476 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, maximum-scale=1">
+    <title>RRS</title>
+    <link rel="icon" href="{{ url_for('static', filename='favicon.png') }}" type="image/png">
+    <link href="{{ url_for('static', filename='css/bootstrap.min.css') }}" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='js/fancybox/jquery.fancybox.css') }}" type="text/css" media="screen" />
+    <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet" type="text/css">
+    <link href="{{ url_for('static', filename='css/font-awesome.css') }}" rel="stylesheet" type="text/css">
+    <link href="{{ url_for('static', filename='css/animate.css') }}" rel="stylesheet" type="text/css">
+    
+    
+
+</head>
+
+<body>
+    <style>
+       
+    </style>
+
+    <div class="header-top">
+
+        <div class="right-top">
+            <ul>
+                <li>
+                    <div class="active" id='google_translate_element' /></i>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+
+    <!--Header_section-->
+    <header id="header_wrapper">
+        <div class="container">
+            <div class="header_box">
+                <div class="logo"><a href="#"><img src="{{ url_for('static', filename='favicon.jpg') }}" alt="logo"></a></div>
+                <nav class="navbar navbar-inverse" role="navigation">
+                    <div class="navbar-header">
+                        <button type="button" id="nav-toggle" class="navbar-toggle" data-toggle="collapse"
+                            data-target="#main-nav"> <span class="sr-only">Toggle navigation</span> <span
+                                class="icon-bar"></span> <span class="icon-bar"></span> <span class="icon-bar"></span>
+                        </button>
+                    </div>
+                    <div id="main-nav" class="collapse navbar-collapse navStyle">
+                        <ul class="nav navbar-nav" id="mainNav">
+                            <li class="active"><a href="#hero_section" class="scroll-link">Home</a></li>
+                            <li><a href="/train-booking" class="scroll-link">Book Tickets</a></li>
+                            <li><a href="#aboutUs" class="scroll-link">About Us</a></li>
+                            <li><a href="#service" class="scroll-link">Services</a></li>
+                            <li><a href="#station" class="scroll-link">STATION</a></li>
+                            <li><a href="#reviews" class="scroll-link">Reviews</a></li>
+                            <li><a href="#team" class="scroll-link">Team</a></li>
+                            <li><a href="#contact" class="scroll-link">Contact</a></li>
+                            {% if user['name'] %}
+                                <li><a href="/login?logout=yes" class="scroll-link">{{ user['name'] }} | Logout</a></li>
+                            {% else %}
+                                <li><a href="/login" class="scroll-link">Login | Signup</a></li>
+                            {% endif %}
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <!--Header_section-->
+
+
+
+
+    <!--Hero_Section-->
+    <section id="hero_section" class="top_cont_outer">
+        <div class="hero_wrapper">
+            <div class="container">
+                <div class="hero_section">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="top_left_cont zoomIn wow animated">
+                                <h2>Railway Ticket <strong>reservation</strong> system</h2>
+                                <p>Book Your Tickets.<br />Lorem Ipsum has been the industry's standard dummy.</p>
+                                <a href="/train-booking" class="read_more2">Book Tickets</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Hero_Section-->
+
+
+
+
+    <section id="aboutUs">
+        <!--Aboutus-->
+        <div class="inner_wrapper aboutUs-container fadeInLeft animated wow">
+            <div class="container">
+                <h2>About Us</h2>
+                <div class="inner_section">
+
+                    <div class="row">
+                        <div class="col-lg-12 about-us">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <h3>Welcome to RAILWAY RESERVATION SYSTEM Services</h3>
+                                    <p>
+                                        Bangladesh railway is the backbone of the country’s logistics 
+                                        sector.We're your trusted platform for convenient and efficient 
+                                        train ticket bookings across the country. Our user-friendly 
+                                        interface makes it easy to search for available trains, choose 
+                                        your preferred seats, and secure your travel plans hassle-free. 
+                                        Whether you're a local commuter or a traveler exploring 
+                                        Bangladesh's scenic landscapes, we're here to streamline your 
+                                        railway booking experience. Your journey begins with us – book
+                                         your tickets today and embark on a seamless travel adventure 
+                                         with Bangladesh Railway.
+                                    </p>
+
+                                    
+
+                                </div>
+                                <!-- /.col-md-6 -->
+                                <div class="col-md-6"></div>
+                                <!-- /.col-md-6 -->
+                            </div>
+                            <!-- /.row -->
+                        </div>
+                        <!-- /.col-lg-12 -->
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Aboutus-->
+
+
+    <!--Service-->
+    <section id="service">
+        <div class="container">
+            <h2>Services</h2>
+            <div class="service_wrapper">
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="service_block">
+                            <div class="service_icon delay-03s animated wow  zoomIn"> <span><i
+                                        class="fa fa-ticket"></i></span> </div>
+                            <h3 class="animated fadeInUp wow">User Registration and Login System</h3>
+                            <p class="animated fadeInDown wow">User can register by their email and can login anytime </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="service_block">
+                            <div class="service_icon icon2  delay-03s animated wow zoomIn"> <span><i
+                                        class="fa fa-train"><img src="{{ url_for('static', filename='img/availability.png') }}"></i></span> </div>
+                            <h3 class="animated fadeInUp wow">Ticket availability status</h3>
+                            <p class="animated fadeInDown wow">Shows the available ticket for passengers desired destination
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="service_block">
+                            <div class="service_icon icon3  delay-03s animated wow zoomIn"> <span><i
+                                        class="fa fa-h"></i><img src="{{ url_for('static', filename='img/confirmation.jpg') }}"></span> </div>
+                            <h3 class="animated fadeInUp wow">Booking confimation and e ticket generation</h3>
+                            <p class="animated fadeInDown wow">Passenger can book theit ticket online by using e ticket </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4 mrgTop">
+                        <div class="service_block">
+                            <div class="service_icon delay-03s animated wow  zoomIn"> <span><i class="fa fa-holy"><img
+                                            src="{{ url_for('static', filename='img/rating.jpg') }}"></i></span> </div>
+                            <h3 class="animated fadeInUp wow">User review and rating system</h3>
+                            <p class="animated fadeInDown wow">User can share their experience by their comments and ratings </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mrgTop">
+                        <div class="service_block">
+                            <div class="service_icon icon2  delay-03s animated wow zoomIn"> <span><i
+                                        class="fa fa-image"><img src="{{ url_for('static', filename='img/sorting.png') }}"></i></span> </div>
+                            <h3 class="animated fadeInUp wow">Sorted ticket price list availibility</h3>
+                            <p class="animated fadeInDown wow">User can easily choose from out sorted available seat list</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mrgTop">
+                        <div class="service_block">
+                            <div class="service_icon icon3  delay-03s animated wow zoomIn"> <span><i class="fa fa-"><img
+                                            src="{{ url_for('static', filename='img/gender.jpg') }}"></i></span> </div>
+                            <h3 class="animated fadeInUp wow">Selecting seat by gender</h3>
+                            <p class="animated fadeInDown wow">User can choose seats with whoom they want to seat</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Service-->
+
+
+
+
+    <!-- Station_portfolio -->
+    <section id="station" class="content">
+
+        <!-- Container -->
+        <div class="container portfolio_title">
+
+            <!-- Title -->
+            <div class="section-title">
+                <h2>KNOW YOUR STATION</h2>
+            </div>
+            <!--/Title -->
+
+        </div>
+        <!-- Container -->
+
+        <div class="portfolio-top"></div>
+
+        <!-- station_Portfolio Filters -->
+        <div class="portfolio">
+
+            <div id="filters" class="sixteen columns">
+                <ul class="clearfix">
+                    <li>
+                        <a id="all" href="#" data-filter="*" class="active">
+                            <h5>All</h5>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="" href="#" data-filter=".prototype">
+                            <h5>Dhaka</h5>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="" href="#" data-filter=".design">
+                            <h5>Chattogram</h5>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="" href="#" data-filter=".android">
+                            <h5>Sylhet</h5>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="" href="#" data-filter=".appleIOS">
+                            <h5>Rajshahi </h5>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="" href="#" data-filter=".web">
+                            <h5>Khulna</h5>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <!--/station_Portfolio Filters -->
+
+            <!-- station_Portfolio Wrapper -->
+            <div class="isotope fadeInLeft animated wow" style="position: relative; overflow: hidden; height: 480px;"
+                id="portfolio_wrapper">
+
+                <!-- station_Portfolio Item -->
+                <div style="position: absolute; left: 170px; top: 0px; transform: translate3d(0px, 0px, 0px) scale3d(1, 1, 1); width: 337px; opacity: 1;"
+                    class="portfolio-item one-four   appleIOS isotope-item">
+                    <div class="portfolio_img"> <img src="https://live.staticflickr.com/4013/4568473518_f54e63ff79_b.jpg" alt="station_Portfolio 1"> </div>
+                    <div class="item_overlay">
+                        <a href="{{ url_for('static', filename='img/Dhaka.jpg') }}" class="item_info fancybox">
+                            <h4 class="project_name">KAMALAPUR RAILWAY STATION</h4>
+                        </a>
+                    </div>
+                </div>
+                <!--/station_Portfolio Item -->
+
+                <!-- station_Portfolio Item-->
+                <div style="position: absolute; left: 170px; top: 0px; transform: translate3d(337px, 0px, 0px) scale3d(1, 1, 1); width: 337px; opacity: 1;"
+                    class="portfolio-item one-four  design isotope-item">
+                    <div class="portfolio_img"> <img src="https://live.staticflickr.com/4465/23873587168_71a32c81e0_b.jpg" alt="station_Portfolio 1"> </div>
+                    <div class="item_overlay">
+                        <a href="{{ url_for('static', filename='img/Chattogram.jpg') }}" class="item_info fancybox">
+                            <h4 class="project_name">CHATTOGRAM RAILWAY STATION</h4>
+                        </a>
+                    </div>
+                </div>
+                <!--/station_Portfolio Item -->
+
+                <!-- station_Portfolio Item -->
+                <div style="position: absolute; left: 170px; top: 0px; transform: translate3d(674px, 0px, 0px) scale3d(1, 1, 1); width: 337px; opacity: 1;"
+                    class="portfolio-item one-four  design  isotope-item">
+                    <div class="portfolio_img"> <img src="https://porzoton.com/wp-content/uploads/2020/06/Sylhet-Railway-Station.jpg" alt="station_Portfolio 1"> </div>
+                    <div class="item_overlay">
+                        <a href="{{ url_for('static', filename='img/Sylhet.jpg') }}" class="item_info fancybox">
+                            <h4 class="project_name">SYLHET RAILWAY STATION</h4>
+                        </a>
+                    </div>
+                </div>
+                <!--/station_Portfolio Item-->
+
+                <!-- station_Portfolio Item-->
+                <div style="position: absolute; left: 170px; top: 0px; transform: translate3d(1011px, 0px, 0px) scale3d(1, 1, 1); width: 337px; opacity: 1;"
+                    class="portfolio-item one-four  android  prototype web isotope-item">
+                    <div class="portfolio_img"> <img src="https://upload.wikimedia.org/wikipedia/commons/f/fd/Rajshahi_Railway_Station_%283%29.jpg" alt="station_Portfolio 1"> </div>
+                    <div class="item_overlay">
+                        <a href="{{ url_for('static', filename='img/Rajshahi.jpg') }}" class="item_info fancybox">
+                            <h4 class="project_name">RAJSHAHI RAILWAY STATION</h4>
+                        </a>
+                    </div>
+                </div>
+                <!-- station_Portfolio Item -->
+
+                <!-- station_Portfolio Item -->
+                <div style="position: absolute; left: 170px; top: 0px; transform: translate3d(0px, 240px, 0px) scale3d(1, 1, 1); width: 337px; opacity: 1;"
+                    class="portfolio-item one-four  design isotope-item">
+                    <div class="portfolio_img"> <img src="https://i.ytimg.com/vi/Ym2Gs2MOOmM/maxresdefault.jpg" alt="station_Portfolio 1"> </div>
+                    <div class="item_overlay">
+                        <a href="{{ url_for('static', filename='img/Khulna.jpg') }}" class="item_info fancybox">
+                            <h4 class="project_name">KHULNA RAILWAY STATION</h4>
+                        </a>
+                    </div>
+                </div>
+                <!--/station_Portfolio Item -->
+
+                <!-- station_Portfolio Item -->
+                <div style="position: absolute; left: 170px; top: 0px; transform: translate3d(337px, 240px, 0px) scale3d(1, 1, 1); width: 337px; opacity: 1;"
+                    class="portfolio-item one-four  web isotope-item">
+                    <div class="portfolio_img"> <img src="https://upload.wikimedia.org/wikipedia/commons/e/e8/MymensinghRailway.jpg" alt="station_Portfolio 1"> </div>
+                    <div class="item_overlay">
+                        <a href="{{ url_for('static', filename='img/Dhaka.jpeg') }}" class="item_info fancybox">
+                            <h4 class="project_name">MYMENSINGH RAILWAY STATION</h4>
+                        </a>
+                    </div>
+                </div>
+                <!--/Portfolio Item -->
+
+                <!-- Portfolio Item  -->
+                <div style="position: absolute; left: 170px; top: 0px; transform: translate3d(674px, 240px, 0px) scale3d(1, 1, 1); width: 337px; opacity: 1;"
+                    class="portfolio-item one-four  design web isotope-item">
+                    <div class="portfolio_img"> <img src="https://bd-info.com/wp-content/uploads/2022/04/Rangpur-Station-Train.jpg" alt="station_Portfolio 1"> </div>
+                    <div class="item_overlay">
+                        <a href="{{ url_for('static', filename='img/Rajshahi.jpg') }}" class="item_info fancybox">
+                            <h4 class="project_name">RANGPUR RAILWAY STATION</h4>
+                        </a>
+                    </div>
+                </div>
+                <!--/station_Portfolio Item -->
+
+                <!-- station_Portfolio Item -->
+                <div style="position: absolute; left: 170px; top: 0px; transform: translate3d(1011px, 240px, 0px) scale3d(1, 1, 1); width: 337px; opacity: 1;"
+                    class="portfolio-item one-four   android isotope-item">
+                    <div class="portfolio_img"> <img src="https://upload.wikimedia.org/wikipedia/commons/6/66/Dhaka_Airport_Railway_Station.jpg" alt="station_Portfolio 1"> </div>
+                    <div class="item_overlay">
+                        <a href="{{ url_for('static', filename='img/Dhaka.JPG') }}" class="item_info fancybox">
+                            <h4 class="project_name">DHAKA AIRPORT RAILWAY STATION</h4>
+                        </a>
+                    </div>
+                </div>
+                <!--/station_Portfolio Item -->
+
+
+
+            </div>
+            <!--/station_Portfolio Wrapper -->
+
+        </div>
+        <!--/station_Portfolio Filters -->
+
+        <div class="portfolio_btm"></div>
+
+
+        <div id="project_container">
+            <div class="clear"></div>
+            <div id="project_data"></div>
+        </div>
+
+
+
+
+        <br><br>
+        <center>
+            <input class="input-btn" type="submit" value="View All">
+
+        </center>
+        <br><br>
+
+    </section>
+
+
+
+
+    <section class="page_section team" id="team">
+        <!--main-section team-start-->
+        <div class="container">
+            <h2>Team</h2>
+            <h6>Project Members Of The Railway Reservation System.</h6>
+            <div class="team_section clearfix">
+                <div class="team_area">
+                    <div class="team_box wow fadeInDown delay-03s">
+                        <div class="team_box_shadow"><a href="javascript:void(0)"></a></div>
+                        <img src="{{ url_for('static', filename='img/Yasin.jpg') }}" alt="">
+                        <ul>
+                            <li><a href="javascript:void(0)" class="fa fa-twitter"></a></li>
+                            <li><a href="https://www.facebook.com/profile.php?id=100069459013173"
+                                    class="fa fa-facebook"></a></li>
+                            <li><a href="javascript:void(0)" class="fa fa-linkedin"></a></li>
+                            <li><a href="javascript:void(0)" class="fa fa-instagram"></a></li>
+                        </ul>
+                    </div>
+                    <h3 class="wow fadeInDown delay-03s">Yasin Mahmood Sakib</h3>
+                    <span class="wow fadeInDown delay-03s">Student</span>
+                </div>
+                <div class="team_area">
+                    <div class="team_box  wow fadeInDown delay-06s">
+                        <div class="team_box_shadow"><a href="javascript:void(0)"></a></div>
+                        <img src="{{ url_for('static', filename='img/ikra.jpg') }}" alt="">
+                        <ul>
+                            <li><a href="javascript:void(0)" class="fa fa-twitter"></a></li>
+                            <li><a href="https://www.facebook.com/rubayettahsin.ikra/"
+                                    class="fa fa-facebook"></a></li>
+                            <li><a href="javascript:void(0)" class="fa fa-linkedin"></a></li>
+                            <li><a href="javascript:void(0)" class="fa fa-instagram"></a></li>
+                        </ul>
+                    </div>
+                    <h3 class="wow fadeInDown delay-06s">Rubayet Tahsin</h3>
+                    <span class="wow fadeInDown delay-06s">Student</span>
+                </div>
+                <div class="team_area">
+                    <div class="team_box wow fadeInDown delay-09s">
+                        <div class="team_box_shadow"><a href="javascript:void(0)"></a></div>
+                        <img src="{{ url_for('static', filename='img/selvee.jpg') }}" alt="">
+                        <ul>
+                            <li><a href="javascript:void(0)" class="fa fa-twitter"></a></li>
+                            <li><a href="https://www.facebook.com/profile.php?id=100025208779390"
+                                    class="fa fa-facebook"></a></li>
+                            <li><a href="javascript:void(0)" class="fa fa-linkedin"></a></li>
+                            <li><a href="javascript:void(0)" class="fa fa-instagram"></a></li>
+                        </ul>
+                    </div>
+                    <h3 class="wow fadeInDown delay-09s"> Samira Monir Selvee</h3>
+                    <span class="wow fadeInDown delay-09s">Sr. Developer</span>
+                </div>
+
+                
+
+            </div>
+        </div>
+    </section>
+    <!--/Team-->
+    
+
+    
+
+    <!------Language Translate script start------>
+    <script src="{{ url_for('static', filename='js/language_tran.js') }}"></script>
+    <!-------Language Translate script End/----------------->
+
+    <script type="text/javascript" src="{{ url_for('static', filename='js/jquery-1.11.0.min.js') }}"></script>
+    <script type="text/javascript" src="{{ url_for('static', filename='js/bootstrap.min.js') }}"></script>
+    <script type="text/javascript" src="{{ url_for('static', filename='js/jquery-scrolltofixed.js') }}"></script>
+    <script type="text/javascript" src="{{ url_for('static', filename='js/jquery.nav.js') }}"></script>
+    <script type="text/javascript" src="{{ url_for('static', filename='js/jquery.easing.1.3.js') }}"></script>
+    <script type="text/javascript" src="{{ url_for('static', filename='js/jquery.isotope.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/fancybox/jquery.fancybox.pack.js') }}" type="text/javascript"></script>
+    <script type="text/javascript" src="{{ url_for('static', filename='js/wow.js') }}"></script>
+    <script type="text/javascript" src="{{ url_for('static', filename='js/custom.js') }}"></script>
+
+
+
+
+
+</body>
+
+</html>
