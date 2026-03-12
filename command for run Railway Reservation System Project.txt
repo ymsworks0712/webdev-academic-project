@@ -1,0 +1,12 @@
+command 1: 
+cd /path/to/MY APP
+
+command 2:
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+
+command 3:
+pip install flask
+
+command 4:
+python app.py
